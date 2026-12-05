@@ -36,7 +36,7 @@ I owned **Mandate A – the 2027 Fund**: interpreting the optimization results, 
 
 | File | What it is |
 |---|---|
-| `Mandate A the fund.docx` | My answers, recommendations and presentation script |
+| `Mandate A - Answers and Recommendations.docx` | My answers, recommendations, and comparison with our Part 1 tiers and RfP 2 split |
 | `Mandate A — The 2027 Fund.pptx` | My Mandate A presentation slides |
 
 **Skills:** linear programming · sensitivity analysis · policy trade-off analysis · consulting-style recommendations · executive communication
